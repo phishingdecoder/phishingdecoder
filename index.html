@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>Phishing Decoder - AI-Powered Passive URL Threat Auditing</title>
+  <meta name="title" content="Phishing Decoder - AI-Powered Passive URL Threat Auditing">
+  <meta name="description" content="Phishing Decoder leverages advanced passive analysis engines and AI Threat Intelligence to audit links for phishing threats instantly. 100% passive, secure, and privacy-focused.">
+  <meta name="keywords" content="phishing decoder, URL scanner, link safety checker, phishing link detector, passive threat audit, cybersecurity tool, AI threat intelligence, scam URL checker, malicious link analysis, web security audit">
+  <meta name="author" content="Phishing Decoder">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://phishdecoder.indevs.in/">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/png" href="logo_-_phishdecod.png">
+  <link rel="apple-touch-icon" href="logo_-_phishdecod.png">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://phishdecoder.indevs.in/">
+  <meta property="og:title" content="Phishing Decoder - AI-Powered Passive URL Threat Auditing">
+  <meta property="og:description" content="Phishing Decoder leverages advanced passive analysis engines and AI Threat Intelligence to audit links for phishing threats instantly. 100% passive, secure, and privacy-focused.">
+  <meta property="og:image" content="https://phishdecoder.indevs.in/logo_-_phishdecod.png">
+  <meta property="og:image:alt" content="Phishing Decoder - AI Passive Threat Analysis Logo">
+  <meta property="og:site_name" content="Phishing Decoder">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://phishdecoder.indevs.in/">
+  <meta name="twitter:title" content="Phishing Decoder - AI-Powered Passive URL Threat Auditing">
+  <meta name="twitter:description" content="Phishing Decoder leverages advanced passive analysis engines and AI Threat Intelligence to audit links for phishing threats instantly. 100% passive, secure, and privacy-focused.">
+  <meta name="twitter:image" content="https://phishdecoder.indevs.in/logo_-_phishdecod.png">
+
+  <!-- Google Fonts: Inter and Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://phishdecoder.indevs.in/#webapp",
+        "url": "https://phishdecoder.indevs.in/",
+        "name": "Phishing Decoder",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "All",
+        "description": "Phishing Decoder leverages advanced passive analysis engines and AI Threat Intelligence to audit links for phishing threats instantly.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://phishdecoder.indevs.in/#organization",
+        "name": "Phishing Decoder",
+        "url": "https://phishdecoder.indevs.in/",
+        "logo": "https://phishdecoder.indevs.in/logo_-_phishdecod.png"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Landing Layout -->
+  <div class="landing-layout">
+    
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="navbar" id="navbar">
+      <div class="navbar-inner">
+
+        <!-- Brand -->
+        <a href="index.html" class="navbar-brand">
+          <img src="logo_-_phishdecod.png" class="navbar-logo" alt="Phishing Decoder">
+          <span class="navbar-brand-name">Phishing Decoder</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="navbar-links" id="navbarLinks">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <!-- Desktop Action Buttons -->
+        <div class="navbar-actions" id="navbarActions">
+          <a href="login.html" class="btn btn-ghost">Login</a>
+          <a href="register.html" class="btn btn-cta">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Hamburger Toggle (mobile only) -->
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </header>
+
+    <!-- Mobile Full-Screen Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-panel">
+
+        <!-- Panel Header -->
+        <div class="mobile-menu-top">
+          <a href="index.html" class="navbar-brand">
+            <img src="logo_-_phishdecod.png" class="navbar-logo" alt="Phishing Decoder" style="height:34px;">
+            <span class="navbar-brand-name">Phishing Decoder</span>
+          </a>
+          <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="mobile-menu-links">
+          <a href="#features" class="mobile-menu-link" data-close>
+            <span class="mm-icon"><i class="fa-solid fa-shield-halved"></i></span>
+            <span>Features</span>
+            <i class="fa-solid fa-chevron-right mm-arrow"></i>
+          </a>
+          <a href="#how-it-works" class="mobile-menu-link" data-close>
+            <span class="mm-icon"><i class="fa-solid fa-circle-nodes"></i></span>
+            <span>How It Works</span>
+            <i class="fa-solid fa-chevron-right mm-arrow"></i>
+          </a>
+          <a href="#faq" class="mobile-menu-link" data-close>
+            <span class="mm-icon"><i class="fa-solid fa-circle-question"></i></span>
+            <span>FAQ</span>
+            <i class="fa-solid fa-chevron-right mm-arrow"></i>
+          </a>
+        </nav>
+
+        <!-- CTA Buttons -->
+        <div class="mobile-menu-ctas">
+          <a href="login.html" class="btn btn-ghost mobile-cta-btn">Login</a>
+          <a href="register.html" class="btn btn-cta mobile-cta-btn">
+            Get Started Free <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Footer tag -->
+        <p class="mobile-menu-footer">AI-Powered Passive URL Threat Auditing</p>
+
+      </div>
+      <!-- Backdrop -->
+      <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-wand-magic-sparkles text-indigo"></i>
+          <span>AI-Powered Passive Cyber Defense</span>
+        </div>
+        <h1 class="hero-app-title"><span class="gradient-text">Phishing Decoder</span></h1>
+        <h2>Passively Decode and Expose <span class="gradient-text">Phishing Links</span></h2>
+        <p>Phishing Decoder conducts 15+ real-time passive security audits on any link, synthesizing risks into plain English threat briefs. Zero active triggers. Zero footprints.</p>
+        
+        <div class="hero-ctas">
+          <a href="register.html" class="btn btn-primary blue-gradient-btn px-lg">Get Started Free <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="hero-bullets">
+          <span><i class="fa-solid fa-circle-check text-green"></i> 100% Passive Scanning</span>
+          <span><i class="fa-solid fa-lock text-indigo"></i> Zero Footprint Audits</span>
+          <span><i class="fa-solid fa-user-shield text-blue"></i> Built for Everyone & Teams</span>
+        </div>
+      </div>
+
+      <!-- Hero Visual (Animated Dashboards Lottie Graphic) -->
+      <div class="hero-visual">
+        <div id="hero-lottie-container" style="width: 100%; max-width: 540px; margin: 0 auto; display: flex; align-items: center; justify-content: center;"></div>
+      </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by-section">
+      <p class="text-center text-muted font-12 uppercase tracking-wide">Trusted by teams at forward-thinking companies</p>
+      <div class="trusted-logos-grid">
+        <div class="trusted-logo"><i class="fa-brands fa-stripe"></i> stripe</div>
+        <div class="trusted-logo"><i class="fa-brands fa-github"></i> GitHub</div>
+        <div class="trusted-logo"><i class="fa-solid fa-circle"></i> Notion</div>
+        <div class="trusted-logo"><i class="fa-brands fa-aws"></i> Amazon</div>
+        <div class="trusted-logo"><i class="fa-solid fa-compass"></i> Arc</div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="analysis-section">
+      <span class="section-tag">Core Security Engines</span>
+      <h2 class="text-center">Engineered for Real-Time Threat Auditing</h2>
+      <p class="section-desc text-center">Our serverless engine executes 15+ passive verification routines on every submitted link without exposing your identity.</p>
+
+      <div class="analysis-grid">
+        <div class="analysis-card glass-card">
+          <div class="card-icon bg-blue-trans"><i class="fa-solid fa-shield text-blue"></i></div>
+          <h3>Passive Host & Header Auditing</h3>
+          <p>Inspects DNS records, SSL certificate handshakes, HTTP security headers (HSTS, CSP, X-Frame-Options), and server signatures via Cloudflare Worker edge proxies.</p>
+        </div>
+        <div class="analysis-card glass-card">
+          <div class="card-icon bg-green-trans"><i class="fa-solid fa-arrows-split-up-and-left text-green"></i></div>
+          <h3>Heuristics & Typosquatting Engine</h3>
+          <p>Calculates Levenshtein edit distance, Shannon URL entropy, homoglyph character spoofing, and nested subdomain tricks against a registry of 30+ enterprise brands.</p>
+        </div>
+        <div class="analysis-card glass-card">
+          <div class="card-icon bg-orange-trans"><i class="fa-solid fa-database text-orange"></i></div>
+          <h3>Aggregated Threat Intelligence</h3>
+          <p>Queries real-time security API feeds and global threat databases—including Google Safe Browsing and WHOIS domain age registries.</p>
+        </div>
+        <div class="analysis-card glass-card">
+          <div class="card-icon bg-purple-trans"><i class="fa-solid fa-shield-heart text-purple"></i></div>
+          <h3>AI Risk Scoring & Threat Breakdown</h3>
+          <p>Synthesizes technical security indicators into a 0–100 safety score, generating plain-English risk factors, security pros, and actionable safety recommendations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-works-section">
+      <span class="section-tag">How It Works</span>
+      <h2 class="text-center">Passive Link Auditing in 4 Steps</h2>
+      
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num bg-blue-trans"><i class="fa-solid fa-copy text-blue"></i></div>
+          <div class="step-connector"></div>
+          <h3>01</h3>
+          <strong>Submit URL</strong>
+          <p>Copy and paste any suspicious URL inside your secure analyst dashboard.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num bg-green-trans"><i class="fa-solid fa-microchip text-green"></i></div>
+          <div class="step-connector"></div>
+          <h3>02</h3>
+          <strong>Run Auditing Pipelines</strong>
+          <p>Our serverless worker triggers passive DNS, SSL, registrars, and blacklist requests.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num bg-orange-trans"><i class="fa-solid fa-wand-magic-sparkles text-orange"></i></div>
+          <div class="step-connector"></div>
+          <h3>03</h3>
+          <strong>Threat Pros & Risk Synthesis</strong>
+          <p>Advanced security engines evaluate findings to draft a clear explanation of threats, pros, and risks.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num bg-purple-trans"><i class="fa-solid fa-file-pdf" style="color: var(--accent);"></i></div>
+          <h3>04</h3>
+          <strong>Secure Auditing Reports</strong>
+          <p>Download structured PDF security reports to present to security teams and auditors.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+      <span class="section-tag">FAQ</span>
+      <h2 class="text-center">Frequently Asked Questions</h2>
+      <p class="section-desc text-center">Clear answers to common questions regarding security, privacy, and our auditing mechanisms.</p>
+
+      <div class="faq-accordion-list">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What is Phishing Decoder and what is its purpose?</h3>
+            <i class="fa-solid fa-plus faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            <p><strong>Phishing Decoder</strong> is an AI-powered cybersecurity URL auditing application designed to help users identify potential phishing scams, domain spoofing, and malicious websites. Its purpose is to provide real-time passive link safety analysis to protect users before clicking unknown links.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Why does Phishing Decoder use Google Sign-In?</h3>
+            <i class="fa-solid fa-plus faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            <p><strong>Phishing Decoder</strong> provides Google Sign-In (OAuth) so users can log in securely without managing additional passwords. Google OAuth authentication allows you to securely access your personal dashboard, track link scan history, and export PDF threat reports.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How does Phishing Decoder detect phishing websites?</h3>
+            <i class="fa-solid fa-plus faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Our system analyzes multiple security indicators such as URL structure, domain characteristics, SSL configuration, redirects, and other technical signals to determine whether a website may pose a phishing risk.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Is my scan history private?</h3>
+            <i class="fa-solid fa-plus faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes. Your scan history is associated with your account and is accessible only after you sign in. We use secure authentication and encrypted connections to help protect your data.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Can Phishing Decoder guarantee that a website is safe?</h3>
+            <i class="fa-solid fa-plus faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            <p>No. While we strive to provide accurate analysis, no automated detection system can guarantee 100% accuracy. Always exercise caution before entering sensitive information on any website.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Is Phishing Decoder free to use?</h3>
+            <i class="fa-solid fa-plus faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes. Phishing Decoder is currently available for free. Additional features may be introduced in the future, but the core phishing detection functionality remains available to users.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-card glass-card">
+        <div class="cta-card-content">
+          <h2>Ready to Check Links Safely?</h2>
+          <p>Join everyday users, individuals, security analysts, and teams who use Phishing Decoder to verify suspicious links with total peace of mind.</p>
+          <a href="register.html" class="btn btn-primary blue-gradient-btn px-xl margin-top-10">Get Started Free <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div id="cta-lottie-container" style="width: 220px; height: 220px; flex-shrink: 0;"></div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="landing-footer">
+      <div class="footer-wrapper">
+        
+        <!-- Main Navigation & Brand Column -->
+        <div class="footer-main-grid">
+          
+          <!-- Brand Column -->
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-logo">
+              <img src="logo_-_phishdecod.png" class="logo-icon" alt="Phishing Decoder Logo">
+              <span class="footer-brand-title">Phishing Decoder</span>
+            </a>
+            <p class="footer-brand-desc">
+              Passively identify, audit, and analyze malicious URLs in real-time before you click. Powered by multi-engine heuristic AI threat intelligence.
+            </p>
+
+            <!-- System Operational Status Pill -->
+            <div class="footer-status-pill">
+              <span class="status-dot-pulse"></span>
+              <span class="status-text">All Engines 100% Operational</span>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="footer-socials">
+            
+              <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub Repository">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn Page">
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a href="https://discord.com" target="_blank" rel="noopener" aria-label="Discord" title="Join Discord Community">
+                <i class="fa-brands fa-discord"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 1: Solutions -->
+          <div class="footer-nav-col">
+            <h4>Solutions</h4>
+            <ul>
+              <li><a href="#features">Threat Scanner <span class="footer-pill-tag tag-green">Live</span></a></li>
+              <li><a href="login.html">Analyst Dashboard</a></li>
+              <li><a href="#how-it-works">Passive Link Auditor</a></li>
+              <li><a href="login.html">AI Risk Scorer</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Resources -->
+          <div class="footer-nav-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#faq">Knowledge Base & FAQ</a></li>
+              <li><a href="#">Threat Research Blog</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Company -->
+          <div class="footer-nav-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#features">About Us</a></li>
+              <li><a href="security-policy.html">Security & Trust</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Trust & Legal -->
+          <div class="footer-nav-col">
+            <h4>Trust & Legal</h4>
+            <ul>
+              <li><a href="term-conditions.html">Terms & Conditions</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+              <li><a href="acceptable-use-policy.html">Acceptable Use Policy</a></li>
+              <li><a href="responsible-disclosure-policy.html">Responsible Disclosure</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p class="copyright-text">
+              &copy; 2026 <strong>Phishing Decoder</strong>. All rights reserved. Developed and managed by Devendra Kumar.
+            </p>
+            <div class="footer-bottom-actions">
+              <span class="region-indicator"><i class="fa-solid fa-globe"></i> Global (EN)</span>
+              <button type="button" class="back-to-top-btn" onclick="scrollToTop()" title="Back to top" aria-label="Scroll back to top">
+                <span>Top</span>
+                <i class="fa-solid fa-arrow-up"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function triggerHeroQuickScan() {
+      const input = document.getElementById('hero-url-input');
+      const val = input ? input.value.trim() : '';
+      if (val) {
+        localStorage.setItem('pending_quick_scan_url', val);
+      }
+      const token = localStorage.getItem('access_token');
+      if (token) {
+        window.location.href = 'dashboard.html';
+      } else {
+        window.location.href = 'login.html';
+      }
+    }
+
+    // FAQ Accordion Toggles (Dynamic height calculation & smooth accordion state)
+    document.querySelectorAll('.faq-item').forEach(item => {
+      const question = item.querySelector('.faq-question');
+      const answer = item.querySelector('.faq-answer');
+
+      question.addEventListener('click', () => {
+        const isOpen = item.classList.contains('active');
+
+        // Close all other active items smoothly
+        document.querySelectorAll('.faq-item').forEach(otherItem => {
+          if (otherItem !== item) {
+            otherItem.classList.remove('active');
+            const otherAnswer = otherItem.querySelector('.faq-answer');
+            if (otherAnswer) {
+              otherAnswer.style.maxHeight = null;
+            }
+          }
+        });
+
+        // Toggle clicked item
+        if (isOpen) {
+          item.classList.remove('active');
+          answer.style.maxHeight = null;
+        } else {
+          item.classList.add('active');
+          answer.style.maxHeight = answer.scrollHeight + 30 + 'px';
+        }
+      });
+    });
+
+    // ===== Mobile Menu =====
+    const navToggle    = document.getElementById('navToggle');
+    const mobileMenu   = document.getElementById('mobileMenu');
+    const menuClose    = document.getElementById('mobileMenuClose');
+    const menuBackdrop = document.getElementById('mobileMenuBackdrop');
+    const menuLinks    = document.querySelectorAll('[data-close]');
+
+    function openMenu() {
+      mobileMenu.classList.add('is-open');
+      navToggle.classList.add('is-active');
+      navToggle.setAttribute('aria-expanded', 'true');
+      navToggle.setAttribute('aria-label', 'Close menu');
+      mobileMenu.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      mobileMenu.classList.remove('is-open');
+      navToggle.classList.remove('is-active');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open menu');
+      mobileMenu.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    navToggle.addEventListener('click', openMenu);
+    menuClose.addEventListener('click', closeMenu);
+    menuBackdrop.addEventListener('click', closeMenu);
+    menuLinks.forEach(l => l.addEventListener('click', (e) => {
+      closeMenu();
+      const href = l.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        const target = document.querySelector(href);
+        if (target) {
+          setTimeout(() => {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }, 50);
+        }
+      }
+    }));
+
+    // Close on Escape key
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('is-open')) closeMenu();
+    });
+  </script>
+
+  <!-- Lottie Animation Engine -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lottie) {
+        // Hero Lottie Animation (Animated Dashboards)
+        const heroContainer = document.getElementById('hero-lottie-container');
+        if (heroContainer) {
+          window.lottie.loadAnimation({
+            container: heroContainer,
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'Animated Dashboards.json'
+          });
+        }
+
+        // CTA Section Lottie Animation (Login (2))
+        const ctaContainer = document.getElementById('cta-lottie-container');
+        if (ctaContainer) {
+          window.lottie.loadAnimation({
+            container: ctaContainer,
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'Login (2).json'
+          });
+        }
+      }
+    });
+  </script>
+</body>
+</html>

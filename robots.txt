@@ -1,0 +1,9 @@
+# Robots.txt for Phishing Decoder
+# https://phishdecoder.indevs.in/
+
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /verify.html
+
+Sitemap: https://phishdecoder.indevs.in/sitemap.xml
